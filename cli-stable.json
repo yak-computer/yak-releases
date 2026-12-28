@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "identity": {
-    "version": "1.17.3",
-    "tag": "cli-v1.17.3",
-    "source_sha": "c6074cd1834d8694c8f7eb32d58a3fe38da58fb6"
+    "version": "1.18.0",
+    "tag": "cli-v1.18.0",
+    "source_sha": "e3822a29a1285af6c6d0ec4748640506142fd069"
   },
-  "manifest_sha256": "7d52b2d9573abb94c660ffe7af85224163048c38df7d319ee325f62dedc392a1"
+  "manifest_sha256": "f2c304a394f1a7b2ec55861e6e10d6ee051273e625bf6510b98fe4ef51887f9a"
 }
